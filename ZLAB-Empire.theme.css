@@ -1,0 +1,244 @@
+/**
+ * @name ZLAB Empire v3 (Ornate Imperial Gold Borders)
+ * @author ZLAB
+ * @version 3.0.0
+ * @description Obsidian black, ornate double-line royal gold frames with corner filigree brackets, gold gradients, and imperial purple accents.
+ */
+
+:root {
+  /* Core Obsidian Backgrounds */
+  --background-primary: rgba(11, 11, 15, 0.86) !important;
+  --background-secondary: rgba(14, 14, 19, 0.90) !important;
+  --background-secondary-alt: rgba(10, 10, 14, 0.95) !important;
+  --background-tertiary: rgba(7, 7, 10, 0.98) !important;
+  --background-floating: #0c0c11 !important;
+  --channeltextarea-background: rgba(16, 16, 22, 0.95) !important;
+  --background-modifier-hover: rgba(212, 175, 55, 0.14) !important;
+  --background-modifier-active: rgba(212, 175, 55, 0.24) !important;
+  --background-modifier-selected: rgba(212, 175, 55, 0.18) !important;
+
+  /* Royal Gold & Grape Purple Accents */
+  --brand-experiment: #d4af37 !important;
+  --brand-500: #d4af37 !important;
+  --brand-560: #b89225 !important;
+  --brand-600: #997618 !important;
+  --text-normal: #f5ebd6 !important;
+  --text-muted: #a6987c !important;
+  --text-link: #ffd700 !important;
+  --interactive-normal: #cbb78b !important;
+  --interactive-hover: #ffd700 !important;
+  --interactive-active: #ffd700 !important;
+  --header-primary: #ffd700 !important;
+  --header-secondary: #c084fc !important;
+  --channels-default: #d8c8a8 !important;
+  --channel-icon: #d4af37 !important;
+
+  /* Ornate Gold Border Tokens */
+  --zlab-gold: #d4af37;
+  --zlab-gold-bright: #ffe57f;
+  --zlab-gold-deep: #8c6a12;
+  --zlab-gold-dim: rgba(212, 175, 55, 0.45);
+  --zlab-gold-gradient: linear-gradient(90deg, #8c6a12 0%, #ffd700 25%, #d4af37 50%, #ffd700 75%, #8c6a12 100%);
+  --zlab-gold-gradient-v: linear-gradient(180deg, #8c6a12 0%, #ffd700 25%, #d4af37 50%, #ffd700 75%, #8c6a12 100%);
+
+  /* Embedded SVG Corner Filigree & Laurel Divider */
+  --zlab-corner-svg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M1 23 L1 5 Q1 1 5 1 L23 1 M5 23 L5 8 Q5 5 8 5 L23 5 M2 2 L9 9' fill='none' stroke='%23ffd700' stroke-width='1.5'/%3E%3Ccircle cx='9' cy='9' r='1.5' fill='%23ffd700'/%3E%3C/svg%3E");
+  --zlab-laurel-divider: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='14' viewBox='0 0 220 14'%3E%3Cline x1='0' y1='7' x2='92' y2='7' stroke='%23d4af37' stroke-width='1.2'/%3E%3Cline x1='128' y1='7' x2='220' y2='7' stroke='%23d4af37' stroke-width='1.2'/%3E%3Cpolygon points='110,2 115,7 110,12 105,7' fill='none' stroke='%23ffd700' stroke-width='1.5'/%3E%3Ccircle cx='98' cy='7' r='2' fill='%23d4af37'/%3E%3Ccircle cx='122' cy='7' r='2' fill='%23d4af37'/%3E%3C/svg%3E");
+
+  /* ZLAB Empire citadel background */
+  --zlab-bg: url("https://raw.githubusercontent.com/forgten/zlab-empire-theme/main/assets/zlab-empire-citadel.png");
+}
+
+/* Fullscreen ZLAB Wallpaper */
+body,
+[class*="appMount_"] {
+  background-image: var(--zlab-bg) !important;
+  background-color: #07070a !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-attachment: fixed !important;
+}
+
+/* Outer Double-Line Imperial Gold Window Frame */
+[class*="app_"] {
+  border: 2px solid var(--zlab-gold) !important;
+  outline: 1px solid var(--zlab-gold-deep) !important;
+  outline-offset: -5px !important;
+  box-shadow: inset 0 0 18px rgba(212, 175, 55, 0.30);
+}
+
+/* Transparent Outer Layers */
+[class*="bg_"],
+[class*="layers_"],
+[class*="layer_"],
+[class*="container_"],
+[class*="chat_"],
+[class*="content_"],
+[class*="scroller_"] {
+  background-color: transparent !important;
+}
+
+/* Ornate Metallic Top Title Bar & Channel Header */
+[class*="typeWindows_"],
+[class*="titleBar_"] {
+  background-color: var(--background-tertiary) !important;
+  border-bottom: 2px solid transparent !important;
+  border-image: var(--zlab-gold-gradient) 1 !important;
+}
+
+[class*="title_"][class*="container_"],
+[class*="header_"] {
+  background-color: var(--background-secondary) !important;
+  border-bottom: 2px solid transparent !important;
+  border-image: var(--zlab-gold-gradient) 1 !important;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.65), inset 0 -1px 0 var(--zlab-gold-deep) !important;
+}
+
+/* Server Sidebar Double-Bevel Gold Frame & Filigree Icon Rings */
+[class*="guilds_"] {
+  background-color: var(--background-tertiary) !important;
+  border-right: 3px double var(--zlab-gold) !important;
+  box-shadow: inset -2px 0 8px rgba(212, 175, 55, 0.20);
+}
+
+[class*="wrapper_"] [class*="childWrapper_"],
+[class*="wrapper_"] img[class*="icon_"],
+[class*="circleIconButton_"] {
+  border: 2px solid var(--zlab-gold) !important;
+  outline: 1px solid var(--zlab-gold-bright) !important;
+  outline-offset: 2px !important;
+  border-radius: 50% !important;
+  box-shadow: 0 0 8px rgba(255, 215, 0, 0.45);
+}
+
+/* Channel Sidebar & Member Sidebar Double-Line Gold Frames */
+[class*="sidebar_"] {
+  background-color: var(--background-secondary) !important;
+  border-right: 3px double var(--zlab-gold) !important;
+  position: relative;
+}
+
+[class*="members_"],
+[class*="membersWrap_"] {
+  background-color: var(--background-secondary) !important;
+  border-left: 3px double var(--zlab-gold) !important;
+  position: relative;
+}
+
+/* Ornate Gold Corner Filigree Brackets on Chat & Member Panels */
+[class*="chatContent_"]::before,
+[class*="chatContent_"]::after {
+  content: "";
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  background-image: var(--zlab-corner-svg);
+  background-repeat: no-repeat;
+  pointer-events: none;
+  z-index: 5;
+}
+
+[class*="chatContent_"]::before {
+  top: 6px;
+  left: 6px;
+}
+
+[class*="chatContent_"]::after {
+  top: 6px;
+  right: 6px;
+  transform: scaleX(-1);
+}
+
+/* Bottom Left User Profile Panel Ornate Gold Box */
+[class*="panels_"] {
+  background-color: var(--background-tertiary) !important;
+  border-top: 3px double var(--zlab-gold) !important;
+  box-shadow: inset 0 1px 8px rgba(212, 175, 55, 0.22);
+}
+
+/* Main Chat Area & Ornate Double-Bordered Message Input Pill */
+[class*="chatContent_"] {
+  background-color: var(--background-primary) !important;
+  position: relative;
+}
+
+[class*="scrollableContainer_"] {
+  background-color: var(--channeltextarea-background) !important;
+  border: 2px solid var(--zlab-gold) !important;
+  outline: 1px solid var(--zlab-gold-deep) !important;
+  outline-offset: -4px !important;
+  border-radius: 16px !important;
+  box-shadow: 0 0 14px rgba(212, 175, 55, 0.32), inset 0 0 8px rgba(168, 85, 247, 0.22);
+}
+
+/* Ornate Gold Search Bar */
+[class*="searchBar_"] {
+  background-color: var(--background-tertiary) !important;
+  border: 1.5px solid var(--zlab-gold) !important;
+  outline: 1px solid var(--zlab-gold-deep) !important;
+  outline-offset: -3px !important;
+  border-radius: 8px !important;
+}
+
+/* Gold Laurel & Diamond Dividers Between Channel Categories */
+[class*="sectionDivider_"] {
+  height: 14px !important;
+  background-color: transparent !important;
+  background-image: var(--zlab-laurel-divider) !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  margin: 6px 0 !important;
+}
+
+/* Gold Avatar Rings & Active Voice Glow */
+[class*="avatar_"] {
+  border: 1.5px solid var(--zlab-gold);
+  box-shadow: 0 0 4px rgba(212, 175, 55, 0.35);
+  border-radius: 50%;
+}
+
+[class*="avatarSpeaking_"] {
+  box-shadow: inset 0 0 0 2px var(--zlab-gold-bright), 0 0 12px rgba(255, 215, 0, 0.85) !important;
+}
+
+/* Gold Category Headers & Active Channel Frame */
+[class*="name_"][class*="container_"] {
+  color: var(--zlab-gold-bright) !important;
+  letter-spacing: 0.08em;
+  text-shadow: 0 0 6px rgba(212, 175, 55, 0.35);
+}
+
+[class*="modeSelected_"] [class*="link_"] {
+  background-color: rgba(212, 175, 55, 0.16) !important;
+  border: 1.5px solid var(--zlab-gold) !important;
+  outline: 1px solid var(--zlab-gold-deep) !important;
+  outline-offset: -3px !important;
+  border-radius: 8px !important;
+}
+
+/* Embedded Media & Message Image Gold Frames */
+[class*="imageWrapper_"],
+[class*="embedFull_"] {
+  border: 2px solid var(--zlab-gold) !important;
+  outline: 1px solid var(--zlab-gold-deep) !important;
+  outline-offset: -4px !important;
+  border-radius: 8px !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.65);
+}
+
+/* Mention Highlight */
+[class*="mentioned_"] {
+  background-color: rgba(212, 175, 55, 0.14) !important;
+  border-left: 3px double var(--zlab-gold-bright) !important;
+}
+
+/* Royal Gold Scrollbars */
+::-webkit-scrollbar-thumb {
+  background: var(--zlab-gold-gradient-v) !important;
+  border: 1px solid var(--zlab-gold-deep) !important;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: rgba(10, 10, 14, 0.65) !important;
+}
