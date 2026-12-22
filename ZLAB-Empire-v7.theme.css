@@ -1,0 +1,458 @@
+/**
+ * @name ZLAB Empire v7 (Deep Bronze Gold, Zero Dividers & Solid Popouts/Settings)
+ * @author ZLAB
+ * @version 7.0.0
+ * @description Subdued antique bronze-gold borders, zero message divider lines, 100% solid opaque Settings & User Profile popouts/modals, wallpaper isolated strictly behind chat messages, and ornate purple grape decals.
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&display=swap');
+
+:root {
+  /* Imperial Fonts */
+  --font-display: 'Cinzel', Georgia, serif !important;
+  --font-headline: 'Cinzel', Georgia, serif !important;
+
+  /* Solid Obsidian Defaults (Settings, Popouts, Modals, Sidebars stay 100% solid!) */
+  --background-primary: #0b0a0f !important;
+  --background-secondary: #0e0d14 !important;
+  --background-secondary-alt: #09080c !important;
+  --background-tertiary: #07060a !important;
+  --background-floating: #0c0b10 !important;
+  --channeltextarea-background: #110f19 !important;
+  --background-modifier-hover: rgba(140, 110, 48, 0.14) !important;
+  --background-modifier-active: rgba(140, 110, 48, 0.22) !important;
+  --background-modifier-selected: rgba(140, 110, 48, 0.18) !important;
+
+  /* Discord New UI Refresh Solid Surface Variables */
+  --bg-overlay-app-frame: #07060a !important;
+  --bg-overlay-chat: rgba(9, 9, 13, 0.62) !important;
+  --bg-overlay-1: #0e0d14 !important;
+  --bg-overlay-2: #0b0a0f !important;
+  --bg-overlay-3: #08070b !important;
+  --background-base-lowest: #07060a !important;
+  --background-base-lower: #0b0a0f !important;
+  --background-base-low: #0e0d14 !important;
+  --background-surface-high: #111018 !important;
+  --background-surface-higher: #15131f !important;
+  --background-surface-highest: #1a1726 !important;
+  --modal-background: #0c0b10 !important;
+  --modal-footer-background: #08070b !important;
+
+  /* Toned-Down Deep Antique Bronze-Gold & Imperial Purple Tokens */
+  --zlab-gold: #8c6e30;
+  --zlab-gold-bright: #b39149;
+  --zlab-gold-deep: #4f3d18;
+  --zlab-purple: #7e22ce;
+  --zlab-purple-bright: #a855f7;
+  --zlab-gold-gradient: linear-gradient(90deg, #4f3d18 0%, #9e7d3b 25%, #755b26 50%, #9e7d3b 75%, #4f3d18 100%);
+  --zlab-gold-gradient-v: linear-gradient(180deg, #4f3d18 0%, #9e7d3b 25%, #755b26 50%, #9e7d3b 75%, #4f3d18 100%);
+
+  /* Core Theme Accents */
+  --brand-experiment: #8c6e30 !important;
+  --brand-500: #8c6e30 !important;
+  --brand-560: #755b26 !important;
+  --brand-600: #5c461c !important;
+  --text-normal: #ede2cc !important;
+  --text-muted: #998b73 !important;
+  --text-link: #b39149 !important;
+  --interactive-normal: #b5a27e !important;
+  --interactive-hover: #cfa95b !important;
+  --interactive-active: #b39149 !important;
+  --header-primary: #c4a158 !important;
+  --header-secondary: #a855f7 !important;
+  --channels-default: #cfc2aa !important;
+  --channel-icon: #8c6e30 !important;
+
+  /* 1. Crowned ZLAB Blimp & Detailed Laurel Wreath Watermark */
+  --zlab-watermark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='360' viewBox='0 0 400 360'%3E%3Cg opacity='0.18' fill='%239e7d3b' stroke='%239e7d3b'%3E%3Cpath d='M188 308 C115 285, 72 220, 82 142 C86 112, 102 88, 122 72' fill='none' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M162 296 Q142 298 134 286 Q150 282 162 296 Z'/%3E%3Cpath d='M138 280 Q116 278 110 264 Q128 263 138 280 Z'/%3E%3Cpath d='M118 258 Q96 252 93 236 Q111 239 118 258 Z'/%3E%3Cpath d='M102 232 Q81 222 81 205 Q98 211 102 232 Z'/%3E%3Cpath d='M91 202 Q72 188 75 170 Q91 180 91 202 Z'/%3E%3Cpath d='M86 170 Q71 153 77 136 Q90 148 86 170 Z'/%3E%3Cpath d='M89 138 Q78 120 87 104 Q97 118 89 138 Z'/%3E%3Cpath d='M100 108 Q94 90 106 77 Q112 92 100 108 Z'/%3E%3Cpath d='M155 292 Q154 274 166 268 Q166 283 155 292 Z'/%3E%3Cpath d='M134 274 Q136 256 149 252 Q147 267 134 274 Z'/%3E%3Cpath d='M116 250 Q121 232 135 230 Q131 245 116 250 Z'/%3E%3Cpath d='M103 222 Q111 205 125 205 Q119 219 103 222 Z'/%3E%3Cpath d='M95 190 Q105 174 119 176 Q111 189 95 190 Z'/%3E%3Cpath d='M93 158 Q105 144 118 148 Q109 159 93 158 Z'/%3E%3Cpath d='M98 126 Q111 114 123 120 Q113 130 98 126 Z'/%3E%3Cpath d='M212 308 C285 285, 328 220, 318 142 C314 112, 298 88, 278 72' fill='none' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M238 296 Q258 298 266 286 Q250 282 238 296 Z'/%3E%3Cpath d='M262 280 Q284 278 290 264 Q272 263 262 280 Z'/%3E%3Cpath d='M282 258 Q304 252 307 236 Q289 239 282 258 Z'/%3E%3Cpath d='M298 232 Q319 222 319 205 Q302 211 298 232 Z'/%3E%3Cpath d='M309 202 Q328 188 325 170 Q309 180 309 202 Z'/%3E%3Cpath d='M314 170 Q329 153 323 136 Q310 148 314 170 Z'/%3E%3Cpath d='M311 138 Q322 120 313 104 Q303 118 311 138 Z'/%3E%3Cpath d='M300 108 Q306 90 294 77 Q288 92 300 108 Z'/%3E%3Cpath d='M245 292 Q246 274 234 268 Q234 283 245 292 Z'/%3E%3Cpath d='M266 274 Q264 256 251 252 Q253 267 266 274 Z'/%3E%3Cpath d='M284 250 Q279 232 265 230 Q269 245 284 250 Z'/%3E%3Cpath d='M297 222 Q289 205 275 205 Q281 219 297 222 Z'/%3E%3Cpath d='M305 190 Q295 174 281 176 Q289 189 305 190 Z'/%3E%3Cpath d='M307 158 Q295 144 282 148 Q291 159 307 158 Z'/%3E%3Cpath d='M302 126 Q289 114 277 120 Q287 130 302 126 Z'/%3E%3Cpath d='M188 308 L216 322 M212 308 L184 322' fill='none' stroke-width='3' stroke-linecap='round'/%3E%3Cpolygon points='156,88 148,54 170,70 182,46 200,68 218,46 230,70 252,54 244,88' stroke-width='2'/%3E%3Ccircle cx='148' cy='50' r='3'/%3E%3Ccircle cx='182' cy='42' r='3'/%3E%3Ccircle cx='200' cy='38' r='4'/%3E%3Ccircle cx='218' cy='42' r='3'/%3E%3Ccircle cx='252' cy='50' r='3'/%3E%3Cpolygon points='200,64 205,72 200,80 195,72' fill='%2307070a'/%3E%3Crect x='156' y='92' width='88' height='5' rx='1.5'/%3E%3Crect x='158' y='100' width='84' height='4' rx='1.5'/%3E%3Cellipse cx='196' cy='175' rx='98' ry='42'/%3E%3Cpath d='M104 162 Q196 150 288 162 M104 188 Q196 200 288 188' fill='none' stroke='%2307070a' stroke-width='2.5'/%3E%3Cpolygon points='272,144 306,132 296,154'/%3E%3Cpolygon points='272,206 306,218 296,196'/%3E%3Crect x='278' y='172' width='34' height='6' rx='2'/%3E%3Cpolygon points='168,217 224,217 218,233 174,233'/%3E%3Crect x='176' y='220' width='6' height='5' fill='%2307070a'/%3E%3Crect x='186' y='220' width='6' height='5' fill='%2307070a'/%3E%3Crect x='196' y='220' width='6' height='5' fill='%2307070a'/%3E%3Crect x='206' y='220' width='6' height='5' fill='%2307070a'/%3E%3Ctext x='194' y='186' text-anchor='middle' font-family='Cinzel, Georgia, serif' font-weight='800' font-size='33' fill='%2307070a' stroke='none' letter-spacing='3'%3EZLAB%3C/text%3E%3C/g%3E%3C/svg%3E");
+
+  /* 2. Subdued Antique Bronze-Gold Baroque Scrollwork Corner + Purple Grape Cluster */
+  --zlab-baroque-grape-corner: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cpath d='M2 94 L2 14 Q2 2 14 2 L94 2' fill='none' stroke='%238c6e30' stroke-width='1.8'/%3E%3Cpath d='M6 94 L6 17 Q6 6 17 6 L94 6' fill='none' stroke='%234f3d18' stroke-width='1.1'/%3E%3Cpath d='M12 12 L26 26 M12 12 C22 10, 32 14, 28 24 C24 32, 14 28, 16 20' fill='none' stroke='%23b39149' stroke-width='1.6' stroke-linecap='round'/%3E%3Cpath d='M28 12 C42 8, 56 14, 52 22 C49 27, 41 24, 44 19' fill='none' stroke='%238c6e30' stroke-width='1.4' stroke-linecap='round'/%3E%3Cpath d='M12 28 C8 42, 14 56, 22 52 C27 49, 24 41, 19 44' fill='none' stroke='%238c6e30' stroke-width='1.4' stroke-linecap='round'/%3E%3Cpath d='M56 10 Q70 8 82 12' fill='none' stroke='%238c6e30' stroke-width='1.2' stroke-linecap='round'/%3E%3Cpath d='M10 56 Q8 70 12 82' fill='none' stroke='%238c6e30' stroke-width='1.2' stroke-linecap='round'/%3E%3Cpolygon points='22,16 27,22 22,28 17,22' fill='%23b39149'/%3E%3Cpath d='M28 28 Q42 36 46 50' fill='none' stroke='%2316a34a' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpath d='M32 32 C40 26, 50 30, 46 38 C42 43, 34 39, 32 32 Z' fill='%2315803d' stroke='%238c6e30' stroke-width='0.8'/%3E%3Ccircle cx='40' cy='48' r='4.8' fill='%237e22ce' stroke='%239e7d3b' stroke-width='0.8'/%3E%3Ccircle cx='49' cy='48' r='4.8' fill='%236b21a8' stroke='%239e7d3b' stroke-width='0.8'/%3E%3Ccircle cx='36' cy='56' r='4.8' fill='%236b21a8' stroke='%239e7d3b' stroke-width='0.8'/%3E%3Ccircle cx='44.5' cy='56' r='5' fill='%239333ea' stroke='%239e7d3b' stroke-width='0.8'/%3E%3Ccircle cx='53' cy='56' r='4.8' fill='%23581c87' stroke='%239e7d3b' stroke-width='0.8'/%3E%3Ccircle cx='40' cy='64' r='4.8' fill='%237e22ce' stroke='%239e7d3b' stroke-width='0.8'/%3E%3Ccircle cx='49' cy='64' r='4.8' fill='%236b21a8' stroke='%239e7d3b' stroke-width='0.8'/%3E%3Ccircle cx='44.5' cy='71' r='4.4' fill='%239333ea' stroke='%239e7d3b' stroke-width='0.8'/%3E%3C/svg%3E");
+
+  /* 3. Baroque Winged Crest & Grape Cluster Header Ornament */
+  --zlab-winged-crest: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='36' viewBox='0 0 180 36'%3E%3Cpath d='M90 14 C76 4, 54 6, 36 14 C22 19, 10 18, 4 16' fill='none' stroke='%23b39149' stroke-width='1.6' stroke-linecap='round'/%3E%3Cpath d='M90 14 C104 4, 126 6, 144 14 C158 19, 170 18, 176 16' fill='none' stroke='%23b39149' stroke-width='1.6' stroke-linecap='round'/%3E%3Cpath d='M90 14 C82 10, 74 14, 76 20 C78 25, 85 24, 86 19' fill='none' stroke='%238c6e30' stroke-width='1.4' stroke-linecap='round'/%3E%3Cpath d='M90 14 C98 10, 106 14, 104 20 C102 25, 95 24, 94 19' fill='none' stroke='%238c6e30' stroke-width='1.4' stroke-linecap='round'/%3E%3Cpath d='M72 13 C64 11, 58 15, 61 19 C63 22, 68 20, 67 17' fill='none' stroke='%238c6e30' stroke-width='1.2'/%3E%3Cpath d='M108 13 C116 11, 122 15, 119 19 C117 22, 112 20, 113 17' fill='none' stroke='%238c6e30' stroke-width='1.2'/%3E%3Ccircle cx='87' cy='23' r='2.8' fill='%237e22ce' stroke='%239e7d3b' stroke-width='0.7'/%3E%3Ccircle cx='93' cy='23' r='2.8' fill='%236b21a8' stroke='%239e7d3b' stroke-width='0.7'/%3E%3Ccircle cx='90' cy='28' r='3' fill='%239333ea' stroke='%239e7d3b' stroke-width='0.7'/%3E%3Ccircle cx='90' cy='33' r='2.4' fill='%236b21a8' stroke='%239e7d3b' stroke-width='0.7'/%3E%3C/svg%3E");
+
+  /* 4. Purple Grapevine & Leaf Decal */
+  --zlab-grape-bunch: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Cpath d='M14 14 Q24 8 34 14' fill='none' stroke='%2316a34a' stroke-width='1.8' stroke-linecap='round'/%3E%3Cpath d='M24 10 C20 2, 10 4, 14 12 C16 15, 22 13, 24 10 Z' fill='%2315803d' stroke='%238c6e30' stroke-width='0.8'/%3E%3Cpath d='M24 10 C28 2, 38 4, 34 12 C32 15, 26 13, 24 10 Z' fill='%2315803d' stroke='%238c6e30' stroke-width='0.8'/%3E%3Ccircle cx='17' cy='20' r='4.5' fill='%237e22ce' stroke='%239e7d3b' stroke-width='0.8'/%3E%3Ccircle cx='24' cy='20' r='4.8' fill='%239333ea' stroke='%239e7d3b' stroke-width='0.8'/%3E%3Ccircle cx='31' cy='20' r='4.5' fill='%236b21a8' stroke='%239e7d3b' stroke-width='0.8'/%3E%3Ccircle cx='20.5' cy='27' r='4.6' fill='%236b21a8' stroke='%239e7d3b' stroke-width='0.8'/%3E%3Ccircle cx='27.5' cy='27' r='4.6' fill='%237e22ce' stroke='%239e7d3b' stroke-width='0.8'/%3E%3Ccircle cx='24' cy='34' r='4.6' fill='%239333ea' stroke='%239e7d3b' stroke-width='0.8'/%3E%3Ccircle cx='24' cy='40.5' r='3.8' fill='%236b21a8' stroke='%239e7d3b' stroke-width='0.8'/%3E%3C/svg%3E");
+
+  /* ZLAB Empire Citadel Wallpaper */
+  --zlab-bg: url("https://raw.githubusercontent.com/forgten/zlab-empire-theme/main/assets/zlab-empire-citadel.png");
+}
+
+/* =========================================================
+   1. ISOLATE WALLPAPER STRICTLY TO MAIN MESSAGE CHAT AREA
+   ========================================================= */
+html,
+body,
+#app-mount,
+[class*="appMount_"],
+[class*="app_"],
+[class*="bg_"] {
+  background-color: #07060a !important;
+  background-image: none !important;
+}
+
+/* Apply citadel wallpaper ONLY to the main chat container */
+[class*="chat_"] {
+  background-image: linear-gradient(rgba(9, 8, 13, 0.56), rgba(9, 8, 13, 0.64)), var(--zlab-bg) !important;
+  background-size: cover !important;
+  background-position: center center !important;
+  background-repeat: no-repeat !important;
+}
+
+[class*="chatContent_"] {
+  background-color: transparent !important;
+  background-image: var(--zlab-watermark) !important;
+  background-repeat: no-repeat !important;
+  background-position: center 46% !important;
+  background-size: 400px 360px !important;
+  position: relative;
+}
+
+/* =========================================================
+   2. FORCE 100% SOLID OPAQUE SETTINGS, PROFILES & MODALS
+   ========================================================= */
+[class*="standardSidebarView_"],
+[class*="sidebarRegion_"],
+[class*="sidebarRegionScroller_"],
+[class*="contentRegion_"],
+[class*="contentRegionScroller_"],
+[class*="layer_"] [class*="standardSidebarView_"],
+[class*="userPopoutOuter_"],
+[class*="userPopoutInner_"],
+[class*="userProfileOuter_"],
+[class*="userProfileInner_"],
+[class*="userProfileModalOuter_"],
+[class*="userProfileModalInner_"],
+[class*="accountProfilePopoutWrapper_"],
+[class*="biteSize_"],
+[class*="fullSize_"],
+[class*="root_"][role="dialog"],
+[class*="modal_"],
+[class*="popout_"],
+[class*="menu_"],
+[class*="autocomplete_"],
+[class*="drawerSizingWrapper_"] {
+  background-color: #0c0b10 !important;
+  background-image: none !important;
+  opacity: 1 !important;
+  backdrop-filter: none !important;
+}
+
+/* Solid Obsidian inner profile cards & bodies */
+[class*="userProfileInner_"]::before,
+[class*="userPopoutInner_"]::before,
+[class*="overlayBackground_"],
+[class*="body_"][class*="container_"] {
+  background-color: #110f17 !important;
+  opacity: 1 !important;
+}
+
+/* Subdued Antique Gold Frame on Popouts & Modals */
+[class*="userPopoutOuter_"],
+[class*="userProfileOuter_"],
+[class*="userProfileModalOuter_"],
+[class*="root_"][role="dialog"],
+[class*="menu_"] {
+  border: 1.5px solid var(--zlab-gold) !important;
+  outline: 1px solid var(--zlab-gold-deep) !important;
+  outline-offset: -4px !important;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.95) !important;
+}
+
+/* =========================================================
+   3. COMPLETELY REMOVE ALL MESSAGE SEPARATOR LINES
+   ========================================================= */
+[class*="divider_"],
+[class*="divider_"][class*="hasContent_"],
+[class*="groupStart_"],
+[class*="messageListItem_"],
+[class*="message_"],
+[class*="cozyMessage_"] {
+  border-top: 0px none transparent !important;
+  border-bottom: 0px none transparent !important;
+  box-shadow: none !important;
+}
+
+[class*="divider_"]:not([class*="sectionDivider_"])::before,
+[class*="divider_"]:not([class*="sectionDivider_"])::after {
+  display: none !important;
+  content: none !important;
+}
+
+/* Keep date pill clean with no horizontal line stretching across chat */
+[class*="divider_"]:not([class*="sectionDivider_"]) {
+  border: none !important;
+  background: transparent !important;
+  height: auto !important;
+  margin: 10px 0 !important;
+}
+
+[class*="divider_"] [class*="content_"] {
+  background-color: #100e17 !important;
+  border: 1px solid var(--zlab-gold-deep) !important;
+  color: var(--zlab-gold-bright) !important;
+  font-family: 'Cinzel', Georgia, serif !important;
+  font-size: 0.72rem !important;
+  padding: 2px 12px !important;
+  border-radius: 12px !important;
+}
+
+/* =========================================================
+   4. IMPERIAL CINZEL & CORMORANT SERIF TYPOGRAPHY
+   ========================================================= */
+[class*="header_"] [class*="name_"],
+[class*="title_"][class*="container_"] h1,
+[class*="title_"][class*="container_"] [class*="title_"],
+[class*="name_"][class*="container_"],
+[class*="membersGroup_"],
+[class*="headerText_"] {
+  font-family: 'Cinzel', Georgia, serif !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+  color: var(--zlab-gold-bright) !important;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.8) !important;
+}
+
+[class*="link_"] [class*="name_"],
+[class*="username_"] {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-weight: 700 !important;
+  font-size: 1.08em !important;
+  letter-spacing: 0.02em !important;
+}
+
+/* =========================================================
+   5. TONED-DOWN ANTIQUE BRONZE-GOLD BORDERS & GRAPE DECALS
+   ========================================================= */
+[class*="app_"] {
+  border: 1.5px solid var(--zlab-gold) !important;
+  outline: 1px solid var(--zlab-gold-deep) !important;
+  outline-offset: -4px !important;
+}
+
+/* Top Title Bar & Channel Header */
+[class*="typeWindows_"],
+[class*="titleBar_"] {
+  background-color: #07060a !important;
+  border-bottom: 1.5px solid transparent !important;
+  border-image: var(--zlab-gold-gradient) 1 !important;
+}
+
+[class*="title_"][class*="container_"],
+[class*="header_"] {
+  background-color: #0c0b10 !important;
+  border-bottom: 1.5px solid transparent !important;
+  border-image: var(--zlab-gold-gradient) 1 !important;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.8) !important;
+  position: relative;
+}
+
+/* Winged Baroque Filigree & Grape Crest hanging under Channel Header */
+[class*="title_"][class*="container_"]::after {
+  content: "";
+  position: absolute;
+  bottom: -24px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 180px;
+  height: 36px;
+  background-image: var(--zlab-winged-crest);
+  background-repeat: no-repeat;
+  background-size: contain;
+  pointer-events: none;
+  z-index: 10;
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.9));
+}
+
+/* Solid Sidebars with Subdued Antique Gold Framing */
+[class*="guilds_"] {
+  background-color: #07060a !important;
+  border-right: 2px double var(--zlab-gold) !important;
+}
+
+[class*="wrapper_"] [class*="childWrapper_"],
+[class*="wrapper_"] img[class*="icon_"],
+[class*="circleIconButton_"] {
+  border: 1.5px solid var(--zlab-gold) !important;
+  outline: 1px solid var(--zlab-purple) !important;
+  outline-offset: 2px !important;
+  border-radius: 50% !important;
+  box-shadow: 0 0 8px rgba(126, 34, 206, 0.35);
+}
+
+[class*="sidebar_"] {
+  background-color: #0c0b10 !important;
+  border-right: 2px double var(--zlab-gold) !important;
+  position: relative;
+}
+
+[class*="members_"],
+[class*="membersWrap_"] {
+  background-color: #0c0b10 !important;
+  border-left: 2px double var(--zlab-gold) !important;
+  position: relative;
+}
+
+/* Baroque Scrollwork Corners + Hanging Grape Clusters in Chat */
+[class*="chatContent_"]::before,
+[class*="chatContent_"]::after {
+  content: "";
+  position: absolute;
+  width: 96px;
+  height: 96px;
+  background-image: var(--zlab-baroque-grape-corner);
+  background-repeat: no-repeat;
+  background-size: contain;
+  pointer-events: none;
+  z-index: 6;
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.9));
+}
+
+[class*="chatContent_"]::before {
+  top: 4px;
+  left: 4px;
+}
+
+[class*="chatContent_"]::after {
+  top: 4px;
+  right: 4px;
+  transform: scaleX(-1);
+}
+
+/* Bottom Baroque Grape Corners on Member List */
+[class*="membersWrap_"]::before,
+[class*="membersWrap_"]::after {
+  content: "";
+  position: absolute;
+  width: 78px;
+  height: 78px;
+  background-image: var(--zlab-baroque-grape-corner);
+  background-repeat: no-repeat;
+  background-size: contain;
+  pointer-events: none;
+  z-index: 6;
+}
+
+[class*="membersWrap_"]::before {
+  bottom: 4px;
+  left: 4px;
+  transform: scaleY(-1);
+}
+
+[class*="membersWrap_"]::after {
+  bottom: 4px;
+  right: 4px;
+  transform: scale(-1, -1);
+}
+
+/* Bottom Left User Profile Panel */
+[class*="panels_"] {
+  background-color: #08070b !important;
+  border-top: 2px double var(--zlab-gold) !important;
+}
+
+/* Message Input Pill with Hanging Grape Cluster Decal */
+[class*="form_"] {
+  position: relative;
+}
+
+[class*="form_"]::after {
+  content: "";
+  position: absolute;
+  right: 22px;
+  top: -22px;
+  width: 48px;
+  height: 48px;
+  background-image: var(--zlab-grape-bunch);
+  background-repeat: no-repeat;
+  background-size: contain;
+  pointer-events: none;
+  z-index: 12;
+  filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.9));
+}
+
+[class*="scrollableContainer_"] {
+  background-color: #110f19 !important;
+  border: 1.5px solid var(--zlab-gold) !important;
+  outline: 1px solid var(--zlab-purple) !important;
+  outline-offset: -4px !important;
+  border-radius: 18px !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.7), inset 0 0 10px rgba(126, 34, 206, 0.25);
+}
+
+/* Search Bar */
+[class*="searchBar_"] {
+  background-color: #08070b !important;
+  border: 1px solid var(--zlab-gold) !important;
+  border-radius: 8px !important;
+}
+
+/* Channel Category Winged Dividers & Grape Icons */
+[class*="sectionDivider_"] {
+  height: 22px !important;
+  background-color: transparent !important;
+  background-image: var(--zlab-winged-crest) !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  background-size: 140px 28px !important;
+  margin: 6px 0 !important;
+}
+
+[class*="name_"][class*="container_"]::before {
+  content: "🍇 ";
+  font-size: 0.9em;
+}
+
+[class*="membersGroup_"]::before {
+  content: "♛ ";
+  color: var(--zlab-gold-bright);
+}
+
+/* Subdued Gold & Purple Avatar Rings */
+[class*="avatar_"] {
+  border: 1.5px solid var(--zlab-gold);
+  box-shadow: 0 0 6px rgba(126, 34, 206, 0.45);
+  border-radius: 50%;
+}
+
+[class*="avatarSpeaking_"] {
+  box-shadow: inset 0 0 0 2px var(--zlab-gold-bright), 0 0 12px rgba(168, 85, 247, 0.85) !important;
+}
+
+/* Active Channel Subdued Gold & Purple Frame */
+[class*="modeSelected_"] [class*="link_"] {
+  background: linear-gradient(90deg, rgba(140, 110, 48, 0.20) 0%, rgba(126, 34, 206, 0.22) 100%) !important;
+  border: 1px solid var(--zlab-gold) !important;
+  outline: 1px solid var(--zlab-purple) !important;
+  outline-offset: -3px !important;
+  border-radius: 8px !important;
+}
+
+/* Embedded Media & Message Image Frames */
+[class*="imageWrapper_"],
+[class*="embedFull_"] {
+  border: 1.5px solid var(--zlab-gold) !important;
+  outline: 1px solid var(--zlab-gold-deep) !important;
+  outline-offset: -4px !important;
+  border-radius: 8px !important;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.8);
+}
+
+/* Mention Highlight */
+[class*="mentioned_"] {
+  background-color: rgba(126, 34, 206, 0.16) !important;
+  border-left: 2.5px solid var(--zlab-purple-bright) !important;
+}
+
+/* Subdued Antique Gold Scrollbars */
+::-webkit-scrollbar-thumb {
+  background: var(--zlab-gold-gradient-v) !important;
+  border: 1px solid var(--zlab-gold-deep) !important;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #08070b !important;
+}
